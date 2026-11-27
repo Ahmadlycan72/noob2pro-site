@@ -73,6 +73,12 @@
   .cards .card:nth-child(6n+5) { --g:linear-gradient(135deg,#dc2626,#f87171); --fold:#7f1d1d; }
   .cards .card:nth-child(6n+6) { --g:linear-gradient(135deg,#0d9488,#2dd4bf); --fold:#134e4a; }
 
+  .shop-btn { display:inline-block; margin-top:18px; padding:12px 30px; background:rgba(13,2,33,0.35);
+    color:#fff; font-weight:900; font-size:17px; border-radius:8px; transform:skew(-6deg);
+    box-shadow:0 6px 18px rgba(0,0,0,0.35), inset 0 2px 0 rgba(255,255,255,0.25); position:relative; }
+  .shop-btn .t { display:inline-block; transform:skew(6deg); }
+  .shop-btn:hover { background:rgba(13,2,33,0.55); }
+
   .schedule { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:30px 18px; }
   .slot { position:relative; display:flex; align-items:center; gap:14px; border-radius:8px;
     padding:16px 22px; transform:skew(-5deg); background:var(--g);
@@ -148,6 +154,18 @@
       <div class="card"><div class="ico">🔴</div><h3>لایو استریمرها</h3><p>هر شب ۲۱:۳۰ لینک پخش زنده — با اولویت حمایت از استریمرهای ایرانی</p></div>
       <div class="card"><div class="ico">🎁</div><h3>رایگان و تخفیف</h3><p>بازی‌های رایگان این هفته و تخفیف‌های واقعی استورها</p></div>
       <div class="card"><div class="ico">🏆</div><h3>مسابقه هفتگی</h3><p>جمعه‌ها با هم رقابت کن و لقب «گیمر هفته» رو بگیر</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-features" id="shop">
+  <div class="container">
+    <h2>🛒 فروشگاه تخفیف‌دار کانال</h2>
+    <p class="sub2">بازی‌های اصلی رو با تخفیف واقعی بخر — خرید از این لینک‌ها حمایت از کاناله (درصد کمیسیون پشتیبانی کانال می‌شه)</p>
+    <div class="cards" style="max-width:1000px;margin:0 auto;">
+      <div class="card"><div class="ico">🎮</div><h3>Kinguin</h3><p>کی‌های ارزان و متنوع — بزرگ‌ترین مارکت‌پلیس بازی</p><a class="shop-btn" href="https://www.kinguin.net/" target="_blank"><span class="t">خرید با تخفیف</span></a></div>
+      <div class="card"><div class="ico">🎁</div><h3>Epic Games</h3><p>هر هفته بازی رایگان — مستقیم از استور رسمی</p><a class="shop-btn" href="https://store.epicgames.com/en-US/free-games" target="_blank"><span class="t">بازی‌های رایگان</span></a></div>
+      <div class="card"><div class="ico">📦</div><h3>Humble Bundle</h3><p>باندل‌های چندتایی با قیمت نجومی — چند بازی با قیمت یکی</p><a class="shop-btn" href="https://www.humblebundle.com/" target="_blank"><span class="t">دیدن باندل‌ها</span></a></div>
     </div>
   </div>
 </section>
