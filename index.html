@@ -36,9 +36,17 @@
   .hero p { font-size:24px; color:#93c5fd; margin-top:20px; position:relative; }
   .hero .btns { margin-top:44px; position:relative; display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
   .btn { padding:18px 44px; border-radius:16px; font-size:19px; font-weight:900; display:inline-block; }
-  .btn-main { background:linear-gradient(135deg,var(--purple),var(--blue)); color:#fff;
-    box-shadow:0 0 50px rgba(124,58,237,0.5); }
-  .btn-ghost { border:1px solid rgba(167,139,250,0.5); color:#c4b5fd; }
+  .btn { position:relative; display:inline-block; padding:22px 52px; font-size:24px; font-weight:900;
+    border-radius:8px; transform:skew(-6deg); box-shadow:0 10px 30px rgba(0,0,0,0.45), inset 0 2px 0 rgba(255,255,255,0.25); }
+  .btn > span, .btn { /* text counter-skew handled below */ }
+  .btn .t { display:inline-block; transform:skew(6deg); }
+  .btn::before { content:''; position:absolute; bottom:-12px; left:14px; width:34px; height:18px;
+    background:#2a1150; transform:skewX(-35deg); z-index:-1; border-radius:0 0 6px 2px; }
+  .btn::after { content:''; position:absolute; bottom:0; left:0; width:26px; height:100%;
+    background:rgba(0,0,0,0.28); clip-path:polygon(0 0, 100% 0, 100% 100%, 0 100%, 30% 50%); }
+  .btn-main { background:linear-gradient(135deg,var(--purple),var(--blue)); color:#fff; }
+  .btn-ghost { background:linear-gradient(135deg,#f97316,#fb923c); color:#fff; border:none; }
+  .btn-ghost::before { background:#7c2d12; }
   .banner-img { width:100%; max-width:900px; border-radius:24px; margin-top:60px;
     border:1px solid rgba(139,92,246,0.3); position:relative; }
 
@@ -76,8 +84,11 @@
   .cta-box { background:linear-gradient(rgba(13,2,33,0.82),rgba(13,2,33,0.82)),url('bf6_bg.jpg') center 60%/cover no-repeat;
     border:1px solid rgba(139,92,246,0.35); border-radius:28px; text-align:center; padding:70px 30px; }
   .cta-box .big-link { display:inline-block; margin-top:30px; background:linear-gradient(135deg,var(--purple),var(--blue));
-    color:#fff; font-size:26px; font-weight:900; padding:22px 56px; border-radius:20px;
-    direction:ltr; box-shadow:0 0 60px rgba(124,58,237,0.55); }
+    color:#fff; font-size:24px; font-weight:900; padding:24px 58px; border-radius:8px; transform:skew(-6deg);
+    direction:ltr; box-shadow:0 10px 30px rgba(0,0,0,0.45), inset 0 2px 0 rgba(255,255,255,0.25); position:relative; }
+  .cta-box .big-link::before { content:''; position:absolute; bottom:-12px; left:14px; width:34px; height:18px;
+    background:#2a1150; transform:skewX(-35deg); border-radius:0 0 6px 2px; }
+  .cta-box .big-link .t { display:inline-block; transform:skew(6deg); }
 
   footer { border-top:1px solid rgba(139,92,246,0.2); padding:40px 0; text-align:center;
     color:#64748b; font-size:14px; }
@@ -99,8 +110,8 @@
   <h1>از <span>Noob</span> تا <span>Pro</span></h1>
   <p>هر چیزی که یه گیمر لازم داره — توی یه کانال</p>
   <div class="btns">
-    <a class="btn btn-main" href="https://t.me/noob2proplayer" target="_blank">همین حالا عضو شو 🚀</a>
-    <a class="btn btn-ghost" href="#schedule">برنامه پست‌ها</a>
+    <a class="btn btn-main" href="https://t.me/noob2proplayer" target="_blank"><span class="t">همین حالا عضو شو 🚀</span></a>
+    <a class="btn btn-ghost" href="#schedule"><span class="t">برنامه پست‌ها</span></a>
   </div>
   <img class="banner-img" src="channel_banner.png" alt="بنر کانال">
 </div>
@@ -151,7 +162,7 @@
     <div class="cta-box">
       <h2>آماده‌ای از Noob شروع کنی و Pro بشی؟</h2>
       <p style="color:#94a3b8; margin-top:14px;">عضویت رایگانه — یه کلیک مونده!</p>
-      <a class="big-link" href="https://t.me/noob2proplayer" target="_blank">t.me/noob2proplayer</a>
+      <a class="big-link" href="https://t.me/noob2proplayer" target="_blank"><span class="t">t.me/noob2proplayer</span></a>
     </div>
   </div>
 </section>
