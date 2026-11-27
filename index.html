@@ -65,7 +65,15 @@
   .stat b { font-size:42px; color:var(--purple); font-weight:900; display:block; }
   .stat span { color:#94a3b8; font-size:15px; }
 
-  .cta-box { background:linear-gradient(135deg,rgba(124,58,237,0.2),rgba(59,130,246,0.15));
+  .sec-features { background:url('bf6_bg.jpg') center 35%/cover no-repeat; position:relative; }
+  .sec-features::before { content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg,#0d0221 0%,rgba(13,2,33,0.78) 25%,rgba(13,2,33,0.72) 75%,#0d0221 100%); }
+  .sec-features > .container { position:relative; }
+  .sec-schedule { background:url('dota2_bg.jpg') center 40%/cover no-repeat; position:relative; }
+  .sec-schedule::before { content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg,#0d0221 0%,rgba(13,2,33,0.82) 25%,rgba(13,2,33,0.78) 75%,#0d0221 100%); }
+  .sec-schedule > .container { position:relative; }
+  .cta-box { background:linear-gradient(rgba(13,2,33,0.82),rgba(13,2,33,0.82)),url('bf6_bg.jpg') center 60%/cover no-repeat;
     border:1px solid rgba(139,92,246,0.35); border-radius:28px; text-align:center; padding:70px 30px; }
   .cta-box .big-link { display:inline-block; margin-top:30px; background:linear-gradient(135deg,var(--purple),var(--blue));
     color:#fff; font-size:26px; font-weight:900; padding:22px 56px; border-radius:20px;
@@ -97,7 +105,7 @@
   <img class="banner-img" src="channel_banner.png" alt="بنر کانال">
 </div>
 
-<section>
+<section class="sec-features">
   <div class="container">
     <h2>چی توی کانال پیدا می‌کنی؟</h2>
     <p class="sub2">محتوای تازه و کاربردی، هر روز از ساعت ۹ صبح تا ۱۹ شب</p>
@@ -112,7 +120,7 @@
   </div>
 </section>
 
-<section id="schedule">
+<section id="schedule" class="sec-schedule">
   <div class="container">
     <h2>برنامه روزانه</h2>
     <p class="sub2">تقریباً هر ساعت یه محتوای تازه</p>
